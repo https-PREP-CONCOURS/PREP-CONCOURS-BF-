@@ -1,4 +1,3 @@
-
 #!/bin/sh
 # Le volume monté appartient à root : on donne l'accès à l'utilisateur « node », puis on lance le serveur sans droits root.
 # Hébergeurs sans privilèges (MSY CLOUD : conteneur sans root et sans capacités) : chown et su-exec y sont refusés ;
